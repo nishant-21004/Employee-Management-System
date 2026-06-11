@@ -1,0 +1,6 @@
+@EMPManagement_HostAddress = http://localhost:5011
+
+GET {{EMPManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
